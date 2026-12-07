@@ -16,12 +16,14 @@ I am an M.Sc. student in **Data Science and Artificial Intelligence (DSAI)** at 
 
 ## News
 
+- **[Dec. 2026]** Paper *"Detection Is Not Resolution: Contextual Trust in Long-Term Memory"* accepted to **AAAI 2027**.
+- **[Dec. 2026]** Reviewing for the **IASEAI 2027** conference.
 - **[Sep. 2026]** Selected as a **Research Fellow** in the Fall 2026 cohort of **SPAR (Supervised Program for Alignment Research)**.
 - **[Jul. 2026]** Served as a **Student Volunteer** at **ACL 2026** in San Diego, USA.
 - **[Jul. 2026]** Reviewing for the **NeurIPS 2026 Evaluations & Datasets Track**.
 - **[Apr. 2026]** Paper *"Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews"* accepted to **ACL 2026 Findings**.
 - **[Apr. 2026]** Awarded the **Saarland Scholarship for International Students** (Summer Semester 2026).
-- **[Feb. 2026]** Paper *"Challenges of Evaluating LLM Safety for User Welfare"* accepted to **IASEAI'26**.
+- **[Feb. 2026]** Paper *"Safe for Whom? Rethinking How We Evaluate the Safety of LLMs for Real Users"* accepted to **IASEAI'26**.
 - **[Dec. 2025]** Started as **Student Research Assistant** at **CISPA Helmholtz Center for Information Security** (Trustworthy ML group).
 - **[Nov. 2025]** Paper *"Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews"* presented at **NeurIPS 2025 Workshop on LLM Evaluation**.
 - **[Nov. 2025]** Paper *"AuditCopilot: Leveraging LLMs for Fraud Detection in Double-Entry Bookkeeping"* presented at **NeurIPS 2025 Workshop on Generative AI in Finance**.

@@ -1,5 +1,10 @@
 main:
 
+  - title: "Detection Is Not Resolution: Contextual Trust in Long-Term Memory"
+    authors: <strong>Sai Suresh Macharla Vasu</strong>, Basil Ebinesar, Hemashruthi Durairaj, Charansai Maddineni, Keyuan Jiang
+    conference_short: AAAI
+    conference: The Forty-First AAAI Conference on Artificial Intelligence <strong>(AAAI 2027)</strong>, 2027.
+
   - title: "Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews"
     authors: <strong>Sai Suresh Macharla Vasu</strong>*, Ivaxi Sheth*, Hui-Po Wang, Ruta Binkyte, Mario Fritz
     conference_short: ACL
@@ -7,7 +12,14 @@ main:
     pdf: https://arxiv.org/abs/2509.13400
     image: ./assets/img/justice_in_judgement.png
 
-  - title: "Challenges of Evaluating LLM Safety for User Welfare"
+  - title: "Style over Substance? Linguistic Bias in LLM-based Peer Review"
+    authors: <strong>Sai Suresh Macharla Vasu</strong>*, Sumedh Santosh Joshi*, Philipp Christmann, Ivaxi Sheth, Ruta Binkyte, Koel Dutta Chowdhury, Raouf Kerkouche, Hui-Po Wang, Mario Fritz
+    conference_short: arXiv
+    conference: arXiv preprint <strong>(arXiv:2610.35254)</strong>, 2026.
+    pdf: https://arxiv.org/abs/2610.35254
+    image: ./assets/img/style_over_substance.png
+
+  - title: "Safe for Whom? Rethinking How We Evaluate the Safety of LLMs for Real Users"
     authors: Manon Kempermann, <strong>Sai Suresh Macharla Vasu</strong>, Mahalakshmi Raveenthiran, Theo Farrell, Ingmar Weber
     conference_short: IASEAI
     conference: International Association for Safe and Ethical AI <strong>(IASEAI'26)</strong>, 2026.
