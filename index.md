@@ -17,7 +17,7 @@ I am an M.Sc. student in **Data Science and Artificial Intelligence (DSAI)** at 
 ## News
 
 - **[Dec. 2026]** Paper *"Detection Is Not Resolution: Contextual Trust in Long-Term Memory"* accepted to **AAAI 2027**.
-- **[Dec. 2026]** Reviewing for the **IASEAI 2027** conference.
+- **[Oct. 2026]** Reviewing for the **IASEAI 2027** conference.
 - **[Sep. 2026]** Selected as a **Research Fellow** in the Fall 2026 cohort of **SPAR (Supervised Program for Alignment Research)**.
 - **[Jul. 2026]** Served as a **Student Volunteer** at **ACL 2026** in San Diego, USA.
 
