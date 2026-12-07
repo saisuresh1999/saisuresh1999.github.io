@@ -20,6 +20,10 @@ I am an M.Sc. student in **Data Science and Artificial Intelligence (DSAI)** at 
 - **[Dec. 2026]** Reviewing for the **IASEAI 2027** conference.
 - **[Sep. 2026]** Selected as a **Research Fellow** in the Fall 2026 cohort of **SPAR (Supervised Program for Alignment Research)**.
 - **[Jul. 2026]** Served as a **Student Volunteer** at **ACL 2026** in San Diego, USA.
+
+<details class="news-more" markdown="1">
+<summary></summary>
+
 - **[Jul. 2026]** Reviewing for the **NeurIPS 2026 Evaluations & Datasets Track**.
 - **[Apr. 2026]** Paper *"Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews"* accepted to **ACL 2026 Findings**.
 - **[Apr. 2026]** Awarded the **Saarland Scholarship for International Students** (Summer Semester 2026).
@@ -29,6 +33,8 @@ I am an M.Sc. student in **Data Science and Artificial Intelligence (DSAI)** at 
 - **[Nov. 2025]** Paper *"AuditCopilot: Leveraging LLMs for Fraud Detection in Double-Entry Bookkeeping"* presented at **NeurIPS 2025 Workshop on Generative AI in Finance**.
 - **[Oct. 2025]** Selected as **Research Fellow** at the **AI Safety Saarland Incubator**.
 - **[Jul. 2025]** Awarded the **Saarland Scholarship for International Students** (Summer Semester 2025).
+
+</details>
 
 {% include_relative _includes/publications.md %}
 

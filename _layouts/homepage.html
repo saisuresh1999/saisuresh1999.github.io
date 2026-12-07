@@ -74,6 +74,37 @@
         color: #ffffff;
         border-bottom-color: #ffffff;
       }
+
+      /* -- Collapsible overflow for the News list -- */
+      details.news-more {
+        margin-top: -12px;
+      }
+      details.news-more > summary {
+        cursor: pointer;
+        display: inline-block;
+        list-style: none;
+        padding: 2px 0;
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: #2c3e50;
+        -webkit-user-select: none;
+        user-select: none;
+      }
+      details.news-more > summary::-webkit-details-marker {
+        display: none;
+      }
+      details.news-more > summary::before {
+        content: "BE  Show more";
+      }
+      details.news-more[open] > summary::before {
+        content: "B4  Show less";
+      }
+      details.news-more > summary:hover {
+        text-decoration: underline;
+      }
+      details.news-more > ul {
+        margin-top: 8px;
+      }
     </style>
 
   </head>

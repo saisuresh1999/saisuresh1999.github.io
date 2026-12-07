@@ -1,9 +1,10 @@
 main:
 
   - title: "Detection Is Not Resolution: Contextual Trust in Long-Term Memory"
-    authors: <strong>Sai Suresh Macharla Vasu</strong>, Basil Ebinesar, Hemashruthi Durairaj, Charansai Maddineni, Keyuan Jiang
+    authors: <strong>Sai Suresh Macharla Vasu</strong>*, Basil Ebinesar*, Hemashruthi Durairaj, Charansai Maddineni, Keyuan Jiang
     conference_short: AAAI
     conference: The Forty-First AAAI Conference on Artificial Intelligence <strong>(AAAI 2027)</strong>, 2027.
+    image: ./assets/img/detection_not_resolution.png
 
   - title: "Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews"
     authors: <strong>Sai Suresh Macharla Vasu</strong>*, Ivaxi Sheth*, Hui-Po Wang, Ruta Binkyte, Mario Fritz
